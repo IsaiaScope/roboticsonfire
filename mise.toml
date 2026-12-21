@@ -1,0 +1,7 @@
+[tools]
+python = "3.12"
+uv = "latest"
+
+[tasks.check]
+description = "Verify the toolchain"
+run = "uv --version && python --version"

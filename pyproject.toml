@@ -1,0 +1,11 @@
+[project]
+name = "roboticsonfire"
+version = "0.0.0"
+description = "Learning robotics from zero: notes, firmware, simulation, robot code, CAD"
+requires-python = ">=3.12"
+dependencies = []
+
+# Members are added when sim/ and robots/so101-puzzle/ get their own
+# pyproject.toml: uv requires one in every directory a member glob matches.
+[tool.uv.workspace]
+members = []
